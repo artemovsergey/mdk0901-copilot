@@ -141,7 +141,7 @@ def check_order(ktp: dict) -> None:
             error(f"КТП: раздел {section.get('number')} без занятий")
             continue
         kinds = [str(lesson.get("kind")) for lesson in lessons]
-        if "practice" not in kinds:
+        if "practice" not in kinds and "coursedesign" not in kinds:
             error(f"КТП: раздел {section.get('number')} без практических занятий")
         if "lecture" not in kinds:
             warn(f"КТП: раздел {section.get('number')} без лекций")

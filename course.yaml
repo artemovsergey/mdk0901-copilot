@@ -4,11 +4,11 @@ course:
   specialty: "09.02.07"
   qualification: "разработчик веб и мультимедийных приложений"
   module: "ПМ.09 Проектирование, разработка и оптимизация веб-приложений"
-  group: ""
-  year: ""
-  study_year: null
-  semester: null
-  teacher: ""
+  group: "ИВ244"
+  year: "2026/2027"
+  study_year: 3
+  semester: "5-6"
+  teacher: "Артёмов Сергей Владимирович"
   repo_slug: "mdk0901-copilot"
   stack: []
 
