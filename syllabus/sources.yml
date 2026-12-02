@@ -48,3 +48,11 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-01/lecture-04.md"
+- key: mdn-forms
+  title: "MDN: HTML forms"
+  url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-05.md"
