@@ -1,4 +1,10 @@
 schema: 1
-
-# Источники для материалов. Заполняется по мере написания лекций и практик.
-sources: []
+sources:
+- key: mdn-web
+  title: "MDN Web Docs: How the web works"
+  url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-01.md"
