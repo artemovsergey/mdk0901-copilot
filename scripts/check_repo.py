@@ -105,13 +105,11 @@ def check_structure() -> None:
 
 
 def check_clean(fresh: bool) -> None:
-    for name in ("dist", ".git"):
-        if not (ROOT / name).exists():
-            continue
+    if (ROOT / "dist").exists():
         if fresh:
-            error(f"в новом репозитории не должно быть {name}/ — удалить")
+            error("в новом репозитории не должно быть dist/ — удалить")
         else:
-            warn(f"{name}/ есть — для репозитория в работе это нормально")
+            warn("dist/ есть — для репозитория в работе это нормально")
     for path in ROOT.rglob("__pycache__"):
         error(f"мусор сборки: {path.relative_to(ROOT)}")
         break
