@@ -144,3 +144,12 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-02/lecture-12.md"
+- key: php-pdo
+  title: "PHP Manual: PDO"
+  url: "https://www.php.net/manual/en/book.pdo.php"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-14.md"
+  - "course/chapter-02/lecture-15.md"
