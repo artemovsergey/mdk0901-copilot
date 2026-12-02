@@ -1,57 +1,2039 @@
-# План курса — единственный источник правды для материалов.
-# Схема плана: plan schema 1.
-# Заполняется агентом course-planner-agent (скилл build-course-plan)
-# из syllabus/ktp.yml. Руками не правится.
-#
-# Занятия:
-#   id            — стабильный идентификатор, префикс раздела + вид + номер,
-#                   например "1-l1" (лекция), "1-p2" (практика), "1-s1" (СР)
-#   kind          — lecture | practice | selfstudy | coursedesign | consultation | exam
-#   number        — номер внутри вида
-#   hours         — часы по КТП
-#   prerequisites — id занятий, которые должны быть пройдены раньше
-#   outcomes      — коды результатов из outcomes (ПК/ОК)
-#   sources       — ключи из syllabus/sources.yml
-#   file          — путь к материалу или null, если материала ещё нет
-#   planned       — true, если занятие есть в КТП, но материала ещё нет
-
+# Сгенерировано скиллом build-course-plan; руками не править.
+# Источник: course.yaml, syllabus/ktp.yml, syllabus/outcomes.yml, заготовки занятий.
 schema: 1
-
 course:
-  code: "МДК 00.00"
-  title: "Название предмета"
-  specialty: "09.02.07"
-  group: "ГРУППА"
-  year: "2026/2027"
-  teacher: "Фамилия И.О."
-
+  code: МДК 09.01
+  title: Проектирование и разработка веб-приложений
+  specialty: 09.02.07
+  group: ИВ244
+  year: 2026/2027
+  teacher: Артёмов Сергей Владимирович
 hours:
-  total: 0
-  theory: 0
-  practice: 0
-  course_design: 0
-  selfstudy: 0
-  consultation: 0
+  total: 220
+  theory: 78
+  practice: 92
+  course_design: 20
+  selfstudy: 20
+  consultation: 10
   exam: 0
-
 outcomes:
-  - code: "ПК 1.1"
-    text: "Формулировка результата обучения"
-
-sections: []
-# Пример раздела:
-# sections:
-#   - number: 1
-#     title: "Основы"
-#     goal: "Что студент умеет после раздела"
-#     lessons:
-#       - id: "1-l1"
-#         kind: lecture
-#         number: 1
-#         title: "Введение"
-#         hours: 2
-#         prerequisites: []
-#         outcomes: ["ПК 1.1"]
-#         sources: ["mdn"]
-#         file: "course/chapter-01/lecture-01.md"
-#         planned: false
+- code: ПК 9.1
+  text: Разрабатывать техническое задание на веб-приложение в соответствии с требованиями
+    заказчика.
+- code: ПК 9.2
+  text: Разрабатывать веб-приложение в соответствии с техническим заданием.
+- code: ПК 9.3
+  text: Разрабатывать интерфейс пользователя веб-приложений в соответствии с техническим
+    заданием.
+- code: ПК 9.4
+  text: Осуществлять техническое сопровождение и восстановление веб-приложений в соответствии
+    с техническим заданием.
+- code: ПК 9.5
+  text: Производить тестирование разработанного веб-приложения.
+- code: ПК 9.6
+  text: Размещать веб-приложения в сети в соответствии с техническим заданием.
+- code: ПК 9.7
+  text: Осуществлять сбор статистической информации о работе веб-приложений для анализа
+    эффективности его работы.
+- code: ПК 9.8
+  text: Осуществлять аудит безопасности веб-приложения в соответствии с регламентами
+    по безопасности.
+- code: ПК 9.9
+  text: Модернизировать веб-приложение с учетом правил и норм подготовки информации
+    для поисковых систем.
+- code: ПК 9.10
+  text: Реализовывать мероприятия по продвижению веб-приложений в информационно-телекоммуникационной
+    сети «Интернет».
+- code: ОК 01
+  text: Выбирать способы решения задач профессиональной деятельности применительно
+    к различным контекстам.
+- code: ОК 02
+  text: Осуществлять поиск, анализ и интерпретацию информации.
+- code: ОК 04
+  text: Работать в коллективе и команде.
+- code: ОК 09
+  text: Использовать информационные технологии в профессиональной деятельности.
+- code: ОК 10
+  text: Пользоваться профессиональной документацией на государственном и иностранном
+    языках.
+sections:
+- number: 1
+  title: Введение в веб-разработку. Основы PHP и формы
+  goal: ''
+  lessons:
+  - id: 1-l1
+    kind: lecture
+    number: 1
+    title: Лекция 1. Введение
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/lecture-01.md
+    presentation: course/chapter-01/presentation-01.md
+    slides: ''
+    planned: true
+  - id: 1-l2
+    kind: lecture
+    number: 2
+    title: Лекция 2. Современные технологии разработки веб-приложений
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/lecture-02.md
+    presentation: course/chapter-01/presentation-02.md
+    slides: ''
+    planned: true
+  - id: 1-l3
+    kind: lecture
+    number: 3
+    title: Лекция 3. Основные требования, предъявляемые к дизайну графических интерфейсов
+      способам передачи информации в сети Интернет
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/lecture-03.md
+    presentation: course/chapter-01/presentation-03.md
+    slides: ''
+    planned: true
+  - id: 1-p1
+    kind: practice
+    number: 1
+    title: Практическая работа 1. Установка программного комплекса. Связка Apache
+      + PHP + MySQL
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-01.md
+    presentation: course/chapter-01/presentation-01.md
+    slides: ''
+    planned: true
+  - id: 1-s1
+    kind: selfstudy
+    number: 1
+    title: Самостоятельная работа 1. Система контроля версий Git и GitHub
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/selfwork-01.md
+    presentation: course/chapter-01/presentation-01.md
+    slides: ''
+    planned: true
+  - id: 1-l4
+    kind: lecture
+    number: 4
+    title: 'Лекция 4. Основы PHP: базовый синтаксис, циклы, массивы'
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/lecture-04.md
+    presentation: course/chapter-01/presentation-04.md
+    slides: ''
+    planned: true
+  - id: 1-p2
+    kind: practice
+    number: 2
+    title: Практическая работа 2. Создание серверных сценариев с использованием технологии
+      PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-02.md
+    presentation: course/chapter-01/presentation-02.md
+    slides: ''
+    planned: true
+  - id: 1-p3
+    kind: practice
+    number: 3
+    title: Практическая работа 3. Программирование базовых конструкций на PHP, обработка
+      строк
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-03.md
+    presentation: course/chapter-01/presentation-03.md
+    slides: ''
+    planned: true
+  - id: 1-p4
+    kind: practice
+    number: 4
+    title: Практическая работа 4. Программирование ветвлений и циклов на PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-04.md
+    presentation: course/chapter-01/presentation-04.md
+    slides: ''
+    planned: true
+  - id: 1-p5
+    kind: practice
+    number: 5
+    title: Практическая работа 5. Программирование массивов на PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-05.md
+    presentation: course/chapter-01/presentation-05.md
+    slides: ''
+    planned: true
+  - id: 1-l5
+    kind: lecture
+    number: 5
+    title: Лекция 5. Формы. Организация форм средствами HTML
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/lecture-05.md
+    presentation: course/chapter-01/presentation-05.md
+    slides: ''
+    planned: true
+  - id: 1-p6
+    kind: practice
+    number: 6
+    title: Практическая работа 6. Обработка данных на форме
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-06.md
+    presentation: course/chapter-01/presentation-06.md
+    slides: ''
+    planned: true
+  - id: 1-l6
+    kind: lecture
+    number: 6
+    title: Лекция 6. Организация форм средствами веб-программирования. Методы GET,
+      POST
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/lecture-06.md
+    presentation: course/chapter-01/presentation-06.md
+    slides: ''
+    planned: true
+  - id: 1-p7
+    kind: practice
+    number: 7
+    title: Практическая работа 7. Обработка данных веб-форм методом GET
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-07.md
+    presentation: course/chapter-01/presentation-07.md
+    slides: ''
+    planned: true
+  - id: 1-p8
+    kind: practice
+    number: 8
+    title: Практическая работа 8. Обработка данных веб-форм методом POST
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-08.md
+    presentation: course/chapter-01/presentation-08.md
+    slides: ''
+    planned: true
+  - id: 1-p9
+    kind: practice
+    number: 9
+    title: Практическая работа 9. Обработка результатов фильтрации данных, полученных
+      с помощью переключателей средствами PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-09.md
+    presentation: course/chapter-01/presentation-09.md
+    slides: ''
+    planned: true
+  - id: 1-p10
+    kind: practice
+    number: 10
+    title: Практическая работа 10. Проверка вводимых пользователем данных на веб-странице
+      средствами PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/practice-10.md
+    presentation: course/chapter-01/presentation-10.md
+    slides: ''
+    planned: true
+  - id: 1-s2
+    kind: selfstudy
+    number: 2
+    title: Самостоятельная работа 2. Разработка технического задания на веб-приложение
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-01/selfwork-02.md
+    presentation: course/chapter-01/presentation-02.md
+    slides: ''
+    planned: true
+- number: 2
+  title: Cookie, сессии, файловая система и базы данных
+  goal: ''
+  lessons:
+  - id: 2-l7
+    kind: lecture
+    number: 7
+    title: Лекция 7. Cookie. HTTP-заголовки ответа сервера
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-07.md
+    presentation: course/chapter-02/presentation-07.md
+    slides: ''
+    planned: true
+  - id: 2-p11
+    kind: practice
+    number: 11
+    title: Практическая работа 11. Создание индивидуального счетчика посещений средствами
+      PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-11.md
+    presentation: course/chapter-02/presentation-11.md
+    slides: ''
+    planned: true
+  - id: 2-p12
+    kind: practice
+    number: 12
+    title: Практическая работа 12. Создание счетчика посещений веб-страницы средствами
+      PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-12.md
+    presentation: course/chapter-02/presentation-12.md
+    slides: ''
+    planned: true
+  - id: 2-l8
+    kind: lecture
+    number: 8
+    title: Лекция 8. Сессии
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-08.md
+    presentation: course/chapter-02/presentation-08.md
+    slides: ''
+    planned: true
+  - id: 2-p13
+    kind: practice
+    number: 13
+    title: Практическая работа 13. Отслеживание сеансов (session). Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-13.md
+    presentation: course/chapter-02/presentation-13.md
+    slides: ''
+    planned: true
+  - id: 2-p14
+    kind: practice
+    number: 14
+    title: Практическая работа 14. Отслеживание сеансов (session). Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-14.md
+    presentation: course/chapter-02/presentation-14.md
+    slides: ''
+    planned: true
+  - id: 2-s3
+    kind: selfstudy
+    number: 3
+    title: Самостоятельная работа 3. Безопасность cookie и сессий
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/selfwork-03.md
+    presentation: course/chapter-02/presentation-03.md
+    slides: ''
+    planned: true
+  - id: 2-l9
+    kind: lecture
+    number: 9
+    title: Лекция 9. Работа с файловой системой
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-09.md
+    presentation: course/chapter-02/presentation-09.md
+    slides: ''
+    planned: true
+  - id: 2-l10
+    kind: lecture
+    number: 10
+    title: 'Лекция 10. Обработка файлов PHP: чтение, запись, загрузка на сервер'
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-10.md
+    presentation: course/chapter-02/presentation-10.md
+    slides: ''
+    planned: true
+  - id: 2-p15
+    kind: practice
+    number: 15
+    title: Практическая работа 15. Организация файлового ввода-вывода
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-15.md
+    presentation: course/chapter-02/presentation-15.md
+    slides: ''
+    planned: true
+  - id: 2-p16
+    kind: practice
+    number: 16
+    title: Практическая работа 16. Загрузка файла на сервер из веб-формы средствами
+      PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-16.md
+    presentation: course/chapter-02/presentation-16.md
+    slides: ''
+    planned: true
+  - id: 2-l11
+    kind: lecture
+    number: 11
+    title: Лекция 11. Основы работы с базами данных
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-11.md
+    presentation: course/chapter-02/presentation-11.md
+    slides: ''
+    planned: true
+  - id: 2-l12
+    kind: lecture
+    number: 12
+    title: 'Лекция 12. Работа с базой данных: MySQL, phpMyAdmin. Часть 1'
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-12.md
+    presentation: course/chapter-02/presentation-12.md
+    slides: ''
+    planned: true
+  - id: 2-l13
+    kind: lecture
+    number: 13
+    title: 'Лекция 13. Работа с базой данных: MySQL, phpMyAdmin. Часть 2'
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-13.md
+    presentation: course/chapter-02/presentation-13.md
+    slides: ''
+    planned: true
+  - id: 2-p17
+    kind: practice
+    number: 17
+    title: Практическая работа 17. Организация поддержки базы данных в PHP
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-17.md
+    presentation: course/chapter-02/presentation-17.md
+    slides: ''
+    planned: true
+  - id: 2-p18
+    kind: practice
+    number: 18
+    title: Практическая работа 18. Создание базы данных программными средствами phpMyAdmin
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-18.md
+    presentation: course/chapter-02/presentation-18.md
+    slides: ''
+    planned: true
+  - id: 2-l14
+    kind: lecture
+    number: 14
+    title: Лекция 14. Извлечение, редактирование и обновление данных из базы данных
+      средствами PHP. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-14.md
+    presentation: course/chapter-02/presentation-14.md
+    slides: ''
+    planned: true
+  - id: 2-l15
+    kind: lecture
+    number: 15
+    title: Лекция 15. Извлечение, редактирование и обновление данных из базы данных
+      средствами PHP. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/lecture-15.md
+    presentation: course/chapter-02/presentation-15.md
+    slides: ''
+    planned: true
+  - id: 2-p19
+    kind: practice
+    number: 19
+    title: Практическая работа 19. Организация связи между клиентской частью веб-приложения
+      и базой данных средствами PHP. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-19.md
+    presentation: course/chapter-02/presentation-19.md
+    slides: ''
+    planned: true
+  - id: 2-p20
+    kind: practice
+    number: 20
+    title: Практическая работа 20. Организация связи между клиентской частью веб-приложения
+      и базой данных средствами PHP. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-20.md
+    presentation: course/chapter-02/presentation-20.md
+    slides: ''
+    planned: true
+  - id: 2-p21
+    kind: practice
+    number: 21
+    title: Практическая работа 21. Реализация запроса на выборку информации из базы
+      данных по заданному критерию средствами PHP и MySQL. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-21.md
+    presentation: course/chapter-02/presentation-21.md
+    slides: ''
+    planned: true
+  - id: 2-p22
+    kind: practice
+    number: 22
+    title: Практическая работа 22. Реализация запроса на выборку информации из базы
+      данных по заданному критерию средствами PHP и MySQL. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/practice-22.md
+    presentation: course/chapter-02/presentation-22.md
+    slides: ''
+    planned: true
+  - id: 2-s4
+    kind: selfstudy
+    number: 4
+    title: Самостоятельная работа 4. SQL-инъекции и защита данных
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-02/selfwork-04.md
+    presentation: course/chapter-02/presentation-04.md
+    slides: ''
+    planned: true
+- number: 3
+  title: ООП, XML, веб-сервисы, сокеты и графика
+  goal: ''
+  lessons:
+  - id: 3-l16
+    kind: lecture
+    number: 16
+    title: Лекция 16. Объектно-ориентированное программирование на PHP. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-16.md
+    presentation: course/chapter-03/presentation-16.md
+    slides: ''
+    planned: true
+  - id: 3-l17
+    kind: lecture
+    number: 17
+    title: Лекция 17. Объектно-ориентированное программирование на PHP. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-17.md
+    presentation: course/chapter-03/presentation-17.md
+    slides: ''
+    planned: true
+  - id: 3-p23
+    kind: practice
+    number: 23
+    title: Практическая работа 23. Создание проекта «Регистрация». Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-23.md
+    presentation: course/chapter-03/presentation-23.md
+    slides: ''
+    planned: true
+  - id: 3-p24
+    kind: practice
+    number: 24
+    title: Практическая работа 24. Создание проекта «Регистрация». Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-24.md
+    presentation: course/chapter-03/presentation-24.md
+    slides: ''
+    planned: true
+  - id: 3-p25
+    kind: practice
+    number: 25
+    title: Практическая работа 25. Создание проекта «Интернет-магазин». Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-25.md
+    presentation: course/chapter-03/presentation-25.md
+    slides: ''
+    planned: true
+  - id: 3-p26
+    kind: practice
+    number: 26
+    title: Практическая работа 26. Создание проекта «Интернет-магазин». Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-26.md
+    presentation: course/chapter-03/presentation-26.md
+    slides: ''
+    planned: true
+  - id: 3-s5
+    kind: selfstudy
+    number: 5
+    title: Самостоятельная работа 5. Composer и автозагрузка классов
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/selfwork-05.md
+    presentation: course/chapter-03/presentation-05.md
+    slides: ''
+    planned: true
+  - id: 3-l18
+    kind: lecture
+    number: 18
+    title: Лекция 18. PHP и XML, стилевые таблицы XSLT. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-18.md
+    presentation: course/chapter-03/presentation-18.md
+    slides: ''
+    planned: true
+  - id: 3-l19
+    kind: lecture
+    number: 19
+    title: Лекция 19. PHP и XML, стилевые таблицы XSLT. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-19.md
+    presentation: course/chapter-03/presentation-19.md
+    slides: ''
+    planned: true
+  - id: 3-p27
+    kind: practice
+    number: 27
+    title: Практическая работа 27. Составление схем XML-документов. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-27.md
+    presentation: course/chapter-03/presentation-27.md
+    slides: ''
+    planned: true
+  - id: 3-p28
+    kind: practice
+    number: 28
+    title: Практическая работа 28. Составление схем XML-документов. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-28.md
+    presentation: course/chapter-03/presentation-28.md
+    slides: ''
+    planned: true
+  - id: 3-p29
+    kind: practice
+    number: 29
+    title: Практическая работа 29. Отображение XML-документов различными способами.
+      Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-29.md
+    presentation: course/chapter-03/presentation-29.md
+    slides: ''
+    planned: true
+  - id: 3-p30
+    kind: practice
+    number: 30
+    title: Практическая работа 30. Отображение XML-документов различными способами.
+      Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-30.md
+    presentation: course/chapter-03/presentation-30.md
+    slides: ''
+    planned: true
+  - id: 3-p31
+    kind: practice
+    number: 31
+    title: Практическая работа 31. Разработка Web-приложения с помощью XML. Часть
+      1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-31.md
+    presentation: course/chapter-03/presentation-31.md
+    slides: ''
+    planned: true
+  - id: 3-p32
+    kind: practice
+    number: 32
+    title: Практическая работа 32. Разработка Web-приложения с помощью XML. Часть
+      2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/practice-32.md
+    presentation: course/chapter-03/presentation-32.md
+    slides: ''
+    planned: true
+  - id: 3-l20
+    kind: lecture
+    number: 20
+    title: Лекция 20. PHP и XML Web-services. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-20.md
+    presentation: course/chapter-03/presentation-20.md
+    slides: ''
+    planned: true
+  - id: 3-l21
+    kind: lecture
+    number: 21
+    title: Лекция 21. PHP и XML Web-services. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-21.md
+    presentation: course/chapter-03/presentation-21.md
+    slides: ''
+    planned: true
+  - id: 3-s6
+    kind: selfstudy
+    number: 6
+    title: Самостоятельная работа 6. REST API и JSON
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/selfwork-06.md
+    presentation: course/chapter-03/presentation-06.md
+    slides: ''
+    planned: true
+  - id: 3-l22
+    kind: lecture
+    number: 22
+    title: Лекция 22. Сокеты и сетевые функции. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-22.md
+    presentation: course/chapter-03/presentation-22.md
+    slides: ''
+    planned: true
+  - id: 3-l23
+    kind: lecture
+    number: 23
+    title: Лекция 23. Сокеты и сетевые функции. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-23.md
+    presentation: course/chapter-03/presentation-23.md
+    slides: ''
+    planned: true
+  - id: 3-l24
+    kind: lecture
+    number: 24
+    title: Лекция 24. Работа с графикой. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-24.md
+    presentation: course/chapter-03/presentation-24.md
+    slides: ''
+    planned: true
+  - id: 3-l25
+    kind: lecture
+    number: 25
+    title: Лекция 25. Работа с графикой. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-03/lecture-25.md
+    presentation: course/chapter-03/presentation-25.md
+    slides: ''
+    planned: true
+- number: 4
+  title: JavaScript, jQuery и AJAX
+  goal: ''
+  lessons:
+  - id: 4-l26
+    kind: lecture
+    number: 26
+    title: Лекция 26. Язык сценариев JavaScript. Объектно-ориентированное программирование.
+      Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-26.md
+    presentation: course/chapter-04/presentation-26.md
+    slides: ''
+    planned: true
+  - id: 4-l27
+    kind: lecture
+    number: 27
+    title: Лекция 27. Язык сценариев JavaScript. Объектно-ориентированное программирование.
+      Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-27.md
+    presentation: course/chapter-04/presentation-27.md
+    slides: ''
+    planned: true
+  - id: 4-p33
+    kind: practice
+    number: 33
+    title: Практическая работа 33. Использование языка сценариев JavaScript при создании
+      web-сайта. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/practice-33.md
+    presentation: course/chapter-04/presentation-33.md
+    slides: ''
+    planned: true
+  - id: 4-p34
+    kind: practice
+    number: 34
+    title: Практическая работа 34. Использование языка сценариев JavaScript при создании
+      web-сайта. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/practice-34.md
+    presentation: course/chapter-04/presentation-34.md
+    slides: ''
+    planned: true
+  - id: 4-l28
+    kind: lecture
+    number: 28
+    title: Лекция 28. Объекты в JavaScript. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-28.md
+    presentation: course/chapter-04/presentation-28.md
+    slides: ''
+    planned: true
+  - id: 4-l29
+    kind: lecture
+    number: 29
+    title: Лекция 29. Объекты в JavaScript. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-29.md
+    presentation: course/chapter-04/presentation-29.md
+    slides: ''
+    planned: true
+  - id: 4-s7
+    kind: selfstudy
+    number: 7
+    title: Самостоятельная работа 7. JavaScript-библиотеки и фреймворки
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/selfwork-07.md
+    presentation: course/chapter-04/presentation-07.md
+    slides: ''
+    planned: true
+  - id: 4-l30
+    kind: lecture
+    number: 30
+    title: Лекция 30. Основы jQuery и основы выборки элементов. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-30.md
+    presentation: course/chapter-04/presentation-30.md
+    slides: ''
+    planned: true
+  - id: 4-l31
+    kind: lecture
+    number: 31
+    title: Лекция 31. Основы jQuery и основы выборки элементов. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-31.md
+    presentation: course/chapter-04/presentation-31.md
+    slides: ''
+    planned: true
+  - id: 4-p35
+    kind: practice
+    number: 35
+    title: Практическая работа 35. Использование библиотеки jQuery. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/practice-35.md
+    presentation: course/chapter-04/presentation-35.md
+    slides: ''
+    planned: true
+  - id: 4-p36
+    kind: practice
+    number: 36
+    title: Практическая работа 36. Использование библиотеки jQuery. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/practice-36.md
+    presentation: course/chapter-04/presentation-36.md
+    slides: ''
+    planned: true
+  - id: 4-l32
+    kind: lecture
+    number: 32
+    title: Лекция 32. Технология AJAX. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-32.md
+    presentation: course/chapter-04/presentation-32.md
+    slides: ''
+    planned: true
+  - id: 4-l33
+    kind: lecture
+    number: 33
+    title: Лекция 33. Технология AJAX. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/lecture-33.md
+    presentation: course/chapter-04/presentation-33.md
+    slides: ''
+    planned: true
+  - id: 4-p37
+    kind: practice
+    number: 37
+    title: Практическая работа 37. Применение технологии AJAX. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/practice-37.md
+    presentation: course/chapter-04/presentation-37.md
+    slides: ''
+    planned: true
+  - id: 4-p38
+    kind: practice
+    number: 38
+    title: Практическая работа 38. Применение технологии AJAX. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/practice-38.md
+    presentation: course/chapter-04/presentation-38.md
+    slides: ''
+    planned: true
+  - id: 4-s8
+    kind: selfstudy
+    number: 8
+    title: 'Самостоятельная работа 8. Асинхронное программирование в JavaScript: Promise,
+      async/await'
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-04/selfwork-08.md
+    presentation: course/chapter-04/presentation-08.md
+    slides: ''
+    planned: true
+- number: 5
+  title: PHP-фреймворки, CMS и публикация сайта
+  goal: ''
+  lessons:
+  - id: 5-l34
+    kind: lecture
+    number: 34
+    title: Лекция 34. PHP фреймворки. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/lecture-34.md
+    presentation: course/chapter-05/presentation-34.md
+    slides: ''
+    planned: true
+  - id: 5-l35
+    kind: lecture
+    number: 35
+    title: Лекция 35. PHP фреймворки. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/lecture-35.md
+    presentation: course/chapter-05/presentation-35.md
+    slides: ''
+    planned: true
+  - id: 5-p39
+    kind: practice
+    number: 39
+    title: Практическая работа 39. Использование фреймворка для создания сайта. Часть
+      1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-39.md
+    presentation: course/chapter-05/presentation-39.md
+    slides: ''
+    planned: true
+  - id: 5-p40
+    kind: practice
+    number: 40
+    title: Практическая работа 40. Использование фреймворка для создания сайта. Часть
+      2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-40.md
+    presentation: course/chapter-05/presentation-40.md
+    slides: ''
+    planned: true
+  - id: 5-l36
+    kind: lecture
+    number: 36
+    title: Лекция 36. CMS. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/lecture-36.md
+    presentation: course/chapter-05/presentation-36.md
+    slides: ''
+    planned: true
+  - id: 5-l37
+    kind: lecture
+    number: 37
+    title: Лекция 37. CMS. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/lecture-37.md
+    presentation: course/chapter-05/presentation-37.md
+    slides: ''
+    planned: true
+  - id: 5-p41
+    kind: practice
+    number: 41
+    title: Практическая работа 41. Создание сайта на CMS. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-41.md
+    presentation: course/chapter-05/presentation-41.md
+    slides: ''
+    planned: true
+  - id: 5-p42
+    kind: practice
+    number: 42
+    title: Практическая работа 42. Создание сайта на CMS. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-42.md
+    presentation: course/chapter-05/presentation-42.md
+    slides: ''
+    planned: true
+  - id: 5-p43
+    kind: practice
+    number: 43
+    title: Практическая работа 43. Администрирование сайта. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-43.md
+    presentation: course/chapter-05/presentation-43.md
+    slides: ''
+    planned: true
+  - id: 5-p44
+    kind: practice
+    number: 44
+    title: Практическая работа 44. Администрирование сайта. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-44.md
+    presentation: course/chapter-05/presentation-44.md
+    slides: ''
+    planned: true
+  - id: 5-s9
+    kind: selfstudy
+    number: 9
+    title: Самостоятельная работа 9. SEO-оптимизация и продвижение сайта
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/selfwork-09.md
+    presentation: course/chapter-05/presentation-09.md
+    slides: ''
+    planned: true
+  - id: 5-l38
+    kind: lecture
+    number: 38
+    title: Лекция 38. Размещение Web-сайта на сервере. Часть 1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/lecture-38.md
+    presentation: course/chapter-05/presentation-38.md
+    slides: ''
+    planned: true
+  - id: 5-l39
+    kind: lecture
+    number: 39
+    title: Лекция 39. Размещение Web-сайта на сервере. Часть 2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/lecture-39.md
+    presentation: course/chapter-05/presentation-39.md
+    slides: ''
+    planned: true
+  - id: 5-p45
+    kind: practice
+    number: 45
+    title: Практическая работа 45. Публикация сайта на бесплатном хостинге. Часть
+      1
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-45.md
+    presentation: course/chapter-05/presentation-45.md
+    slides: ''
+    planned: true
+  - id: 5-p46
+    kind: practice
+    number: 46
+    title: Практическая работа 46. Публикация сайта на бесплатном хостинге. Часть
+      2
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/practice-46.md
+    presentation: course/chapter-05/presentation-46.md
+    slides: ''
+    planned: true
+  - id: 5-s10
+    kind: selfstudy
+    number: 10
+    title: Самостоятельная работа 10. Выбор хостинга и домена для публикации сайта
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-05/selfwork-10.md
+    presentation: course/chapter-05/presentation-10.md
+    slides: ''
+    planned: true
+- number: 6
+  title: Курсовое проектирование
+  goal: ''
+  lessons:
+  - id: 6-c1
+    kind: coursedesign
+    number: 1
+    title: Курсовое проектирование 1. Выдача задания. Требования к курсовому проекту
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-01.md
+    presentation: course/chapter-06/presentation-01.md
+    slides: ''
+    planned: true
+  - id: 6-c2
+    kind: coursedesign
+    number: 2
+    title: Курсовое проектирование 2. Анализ требований и разработка технического
+      задания
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-02.md
+    presentation: course/chapter-06/presentation-02.md
+    slides: ''
+    planned: true
+  - id: 6-c3
+    kind: coursedesign
+    number: 3
+    title: Курсовое проектирование 3. Предпроектное исследование. Спецификация требований
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-03.md
+    presentation: course/chapter-06/presentation-03.md
+    slides: ''
+    planned: true
+  - id: 6-c4
+    kind: coursedesign
+    number: 4
+    title: Курсовое проектирование 4. Проектирование структуры сайта и базы данных
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-04.md
+    presentation: course/chapter-06/presentation-04.md
+    slides: ''
+    planned: true
+  - id: 6-c5
+    kind: coursedesign
+    number: 5
+    title: Курсовое проектирование 5. Разработка дизайна и логотипа
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-05.md
+    presentation: course/chapter-06/presentation-05.md
+    slides: ''
+    planned: true
+  - id: 6-c6
+    kind: coursedesign
+    number: 6
+    title: Курсовое проектирование 6. Реализация клиентской части
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-06.md
+    presentation: course/chapter-06/presentation-06.md
+    slides: ''
+    planned: true
+  - id: 6-c7
+    kind: coursedesign
+    number: 7
+    title: Курсовое проектирование 7. Реализация серверной части
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-07.md
+    presentation: course/chapter-06/presentation-07.md
+    slides: ''
+    planned: true
+  - id: 6-c8
+    kind: coursedesign
+    number: 8
+    title: Курсовое проектирование 8. Подключение базы данных и тестирование
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-08.md
+    presentation: course/chapter-06/presentation-08.md
+    slides: ''
+    planned: true
+  - id: 6-c9
+    kind: coursedesign
+    number: 9
+    title: Курсовое проектирование 9. Оформление пояснительной записки
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-09.md
+    presentation: course/chapter-06/presentation-09.md
+    slides: ''
+    planned: true
+  - id: 6-c10
+    kind: coursedesign
+    number: 10
+    title: Курсовое проектирование 10. Защита курсового проекта
+    hours: 2
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/coursedesign-10.md
+    presentation: course/chapter-06/presentation-10.md
+    slides: ''
+    planned: true
+  - id: 6-q106
+    kind: consultation
+    number: 106
+    title: Консультации
+    hours: 4
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/consultation-106.md
+    presentation: course/chapter-06/presentation-106.md
+    slides: ''
+    planned: true
+  - id: 6-e107
+    kind: exam
+    number: 107
+    title: Экзамен
+    hours: 6
+    prerequisites: []
+    outcomes:
+    - ПК 9.1
+    - ПК 9.2
+    - ПК 9.3
+    - ПК 9.4
+    - ПК 9.5
+    - ПК 9.6
+    sources: []
+    file: course/chapter-06/exam-107.md
+    presentation: course/chapter-06/presentation-107.md
+    slides: ''
+    planned: true

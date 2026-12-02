@@ -47,6 +47,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 1. Введение
+    file: course/chapter-01/lecture-01.md
+    presentation: course/chapter-01/presentation-01.md
   - number: 2
     id: 1-l2
     hours: 2
@@ -61,6 +63,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 2. Современные технологии разработки веб-приложений
+    file: course/chapter-01/lecture-02.md
+    presentation: course/chapter-01/presentation-02.md
   - number: 3
     id: 1-l3
     hours: 2
@@ -76,6 +80,8 @@ sections:
     - ПК 9.6
     title: Лекция 3. Основные требования, предъявляемые к дизайну графических интерфейсов
       способам передачи информации в сети Интернет
+    file: course/chapter-01/lecture-03.md
+    presentation: course/chapter-01/presentation-03.md
   - number: 1
     id: 1-p1
     hours: 2
@@ -91,6 +97,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 1. Установка программного комплекса. Связка Apache
       + PHP + MySQL
+    file: course/chapter-01/practice-01.md
+    presentation: course/chapter-01/presentation-01.md
   - number: 1
     id: 1-s1
     hours: 2
@@ -105,6 +113,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 1. Система контроля версий Git и GitHub
+    file: course/chapter-01/selfwork-01.md
+    presentation: course/chapter-01/presentation-01.md
   - number: 4
     id: 1-l4
     hours: 2
@@ -119,6 +129,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: 'Лекция 4. Основы PHP: базовый синтаксис, циклы, массивы'
+    file: course/chapter-01/lecture-04.md
+    presentation: course/chapter-01/presentation-04.md
   - number: 2
     id: 1-p2
     hours: 2
@@ -134,6 +146,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 2. Создание серверных сценариев с использованием технологии
       PHP
+    file: course/chapter-01/practice-02.md
+    presentation: course/chapter-01/presentation-02.md
   - number: 3
     id: 1-p3
     hours: 2
@@ -149,6 +163,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 3. Программирование базовых конструкций на PHP, обработка
       строк
+    file: course/chapter-01/practice-03.md
+    presentation: course/chapter-01/presentation-03.md
   - number: 4
     id: 1-p4
     hours: 2
@@ -163,6 +179,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 4. Программирование ветвлений и циклов на PHP
+    file: course/chapter-01/practice-04.md
+    presentation: course/chapter-01/presentation-04.md
   - number: 5
     id: 1-p5
     hours: 2
@@ -177,6 +195,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 5. Программирование массивов на PHP
+    file: course/chapter-01/practice-05.md
+    presentation: course/chapter-01/presentation-05.md
   - number: 5
     id: 1-l5
     hours: 2
@@ -191,6 +211,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 5. Формы. Организация форм средствами HTML
+    file: course/chapter-01/lecture-05.md
+    presentation: course/chapter-01/presentation-05.md
   - number: 6
     id: 1-p6
     hours: 2
@@ -205,6 +227,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 6. Обработка данных на форме
+    file: course/chapter-01/practice-06.md
+    presentation: course/chapter-01/presentation-06.md
   - number: 6
     id: 1-l6
     hours: 2
@@ -220,6 +244,8 @@ sections:
     - ПК 9.6
     title: Лекция 6. Организация форм средствами веб-программирования. Методы GET,
       POST
+    file: course/chapter-01/lecture-06.md
+    presentation: course/chapter-01/presentation-06.md
   - number: 7
     id: 1-p7
     hours: 2
@@ -234,6 +260,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 7. Обработка данных веб-форм методом GET
+    file: course/chapter-01/practice-07.md
+    presentation: course/chapter-01/presentation-07.md
   - number: 8
     id: 1-p8
     hours: 2
@@ -248,6 +276,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 8. Обработка данных веб-форм методом POST
+    file: course/chapter-01/practice-08.md
+    presentation: course/chapter-01/presentation-08.md
   - number: 9
     id: 1-p9
     hours: 2
@@ -263,6 +293,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 9. Обработка результатов фильтрации данных, полученных
       с помощью переключателей средствами PHP
+    file: course/chapter-01/practice-09.md
+    presentation: course/chapter-01/presentation-09.md
   - number: 10
     id: 1-p10
     hours: 2
@@ -278,6 +310,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 10. Проверка вводимых пользователем данных на веб-странице
       средствами PHP
+    file: course/chapter-01/practice-10.md
+    presentation: course/chapter-01/presentation-10.md
   - number: 2
     id: 1-s2
     hours: 2
@@ -292,6 +326,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 2. Разработка технического задания на веб-приложение
+    file: course/chapter-01/selfwork-02.md
+    presentation: course/chapter-01/presentation-02.md
 - number: 2
   title: Cookie, сессии, файловая система и базы данных
   hours: 46
@@ -310,6 +346,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 7. Cookie. HTTP-заголовки ответа сервера
+    file: course/chapter-02/lecture-07.md
+    presentation: course/chapter-02/presentation-07.md
   - number: 11
     id: 2-p11
     hours: 2
@@ -325,6 +363,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 11. Создание индивидуального счетчика посещений средствами
       PHP
+    file: course/chapter-02/practice-11.md
+    presentation: course/chapter-02/presentation-11.md
   - number: 12
     id: 2-p12
     hours: 2
@@ -340,6 +380,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 12. Создание счетчика посещений веб-страницы средствами
       PHP
+    file: course/chapter-02/practice-12.md
+    presentation: course/chapter-02/presentation-12.md
   - number: 8
     id: 2-l8
     hours: 2
@@ -354,6 +396,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 8. Сессии
+    file: course/chapter-02/lecture-08.md
+    presentation: course/chapter-02/presentation-08.md
   - number: 13
     id: 2-p13
     hours: 2
@@ -368,6 +412,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 13. Отслеживание сеансов (session). Часть 1
+    file: course/chapter-02/practice-13.md
+    presentation: course/chapter-02/presentation-13.md
   - number: 14
     id: 2-p14
     hours: 2
@@ -382,6 +428,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 14. Отслеживание сеансов (session). Часть 2
+    file: course/chapter-02/practice-14.md
+    presentation: course/chapter-02/presentation-14.md
   - number: 3
     id: 2-s3
     hours: 2
@@ -396,6 +444,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 3. Безопасность cookie и сессий
+    file: course/chapter-02/selfwork-03.md
+    presentation: course/chapter-02/presentation-03.md
   - number: 9
     id: 2-l9
     hours: 2
@@ -410,6 +460,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 9. Работа с файловой системой
+    file: course/chapter-02/lecture-09.md
+    presentation: course/chapter-02/presentation-09.md
   - number: 10
     id: 2-l10
     hours: 2
@@ -424,6 +476,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: 'Лекция 10. Обработка файлов PHP: чтение, запись, загрузка на сервер'
+    file: course/chapter-02/lecture-10.md
+    presentation: course/chapter-02/presentation-10.md
   - number: 15
     id: 2-p15
     hours: 2
@@ -438,6 +492,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 15. Организация файлового ввода-вывода
+    file: course/chapter-02/practice-15.md
+    presentation: course/chapter-02/presentation-15.md
   - number: 16
     id: 2-p16
     hours: 2
@@ -453,6 +509,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 16. Загрузка файла на сервер из веб-формы средствами
       PHP
+    file: course/chapter-02/practice-16.md
+    presentation: course/chapter-02/presentation-16.md
   - number: 11
     id: 2-l11
     hours: 2
@@ -467,6 +525,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 11. Основы работы с базами данных
+    file: course/chapter-02/lecture-11.md
+    presentation: course/chapter-02/presentation-11.md
   - number: 12
     id: 2-l12
     hours: 2
@@ -481,6 +541,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: 'Лекция 12. Работа с базой данных: MySQL, phpMyAdmin. Часть 1'
+    file: course/chapter-02/lecture-12.md
+    presentation: course/chapter-02/presentation-12.md
   - number: 13
     id: 2-l13
     hours: 2
@@ -495,6 +557,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: 'Лекция 13. Работа с базой данных: MySQL, phpMyAdmin. Часть 2'
+    file: course/chapter-02/lecture-13.md
+    presentation: course/chapter-02/presentation-13.md
   - number: 17
     id: 2-p17
     hours: 2
@@ -509,6 +573,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 17. Организация поддержки базы данных в PHP
+    file: course/chapter-02/practice-17.md
+    presentation: course/chapter-02/presentation-17.md
   - number: 18
     id: 2-p18
     hours: 2
@@ -523,6 +589,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 18. Создание базы данных программными средствами phpMyAdmin
+    file: course/chapter-02/practice-18.md
+    presentation: course/chapter-02/presentation-18.md
   - number: 14
     id: 2-l14
     hours: 2
@@ -538,6 +606,8 @@ sections:
     - ПК 9.6
     title: Лекция 14. Извлечение, редактирование и обновление данных из базы данных
       средствами PHP. Часть 1
+    file: course/chapter-02/lecture-14.md
+    presentation: course/chapter-02/presentation-14.md
   - number: 15
     id: 2-l15
     hours: 2
@@ -553,6 +623,8 @@ sections:
     - ПК 9.6
     title: Лекция 15. Извлечение, редактирование и обновление данных из базы данных
       средствами PHP. Часть 2
+    file: course/chapter-02/lecture-15.md
+    presentation: course/chapter-02/presentation-15.md
   - number: 19
     id: 2-p19
     hours: 2
@@ -568,6 +640,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 19. Организация связи между клиентской частью веб-приложения
       и базой данных средствами PHP. Часть 1
+    file: course/chapter-02/practice-19.md
+    presentation: course/chapter-02/presentation-19.md
   - number: 20
     id: 2-p20
     hours: 2
@@ -583,6 +657,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 20. Организация связи между клиентской частью веб-приложения
       и базой данных средствами PHP. Часть 2
+    file: course/chapter-02/practice-20.md
+    presentation: course/chapter-02/presentation-20.md
   - number: 21
     id: 2-p21
     hours: 2
@@ -598,6 +674,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 21. Реализация запроса на выборку информации из базы
       данных по заданному критерию средствами PHP и MySQL. Часть 1
+    file: course/chapter-02/practice-21.md
+    presentation: course/chapter-02/presentation-21.md
   - number: 22
     id: 2-p22
     hours: 2
@@ -613,6 +691,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 22. Реализация запроса на выборку информации из базы
       данных по заданному критерию средствами PHP и MySQL. Часть 2
+    file: course/chapter-02/practice-22.md
+    presentation: course/chapter-02/presentation-22.md
   - number: 4
     id: 2-s4
     hours: 2
@@ -627,6 +707,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 4. SQL-инъекции и защита данных
+    file: course/chapter-02/selfwork-04.md
+    presentation: course/chapter-02/presentation-04.md
 - number: 3
   title: ООП, XML, веб-сервисы, сокеты и графика
   hours: 44
@@ -645,6 +727,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 16. Объектно-ориентированное программирование на PHP. Часть 1
+    file: course/chapter-03/lecture-16.md
+    presentation: course/chapter-03/presentation-16.md
   - number: 17
     id: 3-l17
     hours: 2
@@ -659,6 +743,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 17. Объектно-ориентированное программирование на PHP. Часть 2
+    file: course/chapter-03/lecture-17.md
+    presentation: course/chapter-03/presentation-17.md
   - number: 23
     id: 3-p23
     hours: 2
@@ -673,6 +759,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 23. Создание проекта «Регистрация». Часть 1
+    file: course/chapter-03/practice-23.md
+    presentation: course/chapter-03/presentation-23.md
   - number: 24
     id: 3-p24
     hours: 2
@@ -687,6 +775,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 24. Создание проекта «Регистрация». Часть 2
+    file: course/chapter-03/practice-24.md
+    presentation: course/chapter-03/presentation-24.md
   - number: 25
     id: 3-p25
     hours: 2
@@ -701,6 +791,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 25. Создание проекта «Интернет-магазин». Часть 1
+    file: course/chapter-03/practice-25.md
+    presentation: course/chapter-03/presentation-25.md
   - number: 26
     id: 3-p26
     hours: 2
@@ -715,6 +807,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 26. Создание проекта «Интернет-магазин». Часть 2
+    file: course/chapter-03/practice-26.md
+    presentation: course/chapter-03/presentation-26.md
   - number: 5
     id: 3-s5
     hours: 2
@@ -729,6 +823,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 5. Composer и автозагрузка классов
+    file: course/chapter-03/selfwork-05.md
+    presentation: course/chapter-03/presentation-05.md
   - number: 18
     id: 3-l18
     hours: 2
@@ -743,6 +839,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 18. PHP и XML, стилевые таблицы XSLT. Часть 1
+    file: course/chapter-03/lecture-18.md
+    presentation: course/chapter-03/presentation-18.md
   - number: 19
     id: 3-l19
     hours: 2
@@ -757,6 +855,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 19. PHP и XML, стилевые таблицы XSLT. Часть 2
+    file: course/chapter-03/lecture-19.md
+    presentation: course/chapter-03/presentation-19.md
   - number: 27
     id: 3-p27
     hours: 2
@@ -771,6 +871,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 27. Составление схем XML-документов. Часть 1
+    file: course/chapter-03/practice-27.md
+    presentation: course/chapter-03/presentation-27.md
   - number: 28
     id: 3-p28
     hours: 2
@@ -785,6 +887,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 28. Составление схем XML-документов. Часть 2
+    file: course/chapter-03/practice-28.md
+    presentation: course/chapter-03/presentation-28.md
   - number: 29
     id: 3-p29
     hours: 2
@@ -800,6 +904,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 29. Отображение XML-документов различными способами.
       Часть 1
+    file: course/chapter-03/practice-29.md
+    presentation: course/chapter-03/presentation-29.md
   - number: 30
     id: 3-p30
     hours: 2
@@ -815,6 +921,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 30. Отображение XML-документов различными способами.
       Часть 2
+    file: course/chapter-03/practice-30.md
+    presentation: course/chapter-03/presentation-30.md
   - number: 31
     id: 3-p31
     hours: 2
@@ -830,6 +938,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 31. Разработка Web-приложения с помощью XML. Часть
       1
+    file: course/chapter-03/practice-31.md
+    presentation: course/chapter-03/presentation-31.md
   - number: 32
     id: 3-p32
     hours: 2
@@ -845,6 +955,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 32. Разработка Web-приложения с помощью XML. Часть
       2
+    file: course/chapter-03/practice-32.md
+    presentation: course/chapter-03/presentation-32.md
   - number: 20
     id: 3-l20
     hours: 2
@@ -859,6 +971,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 20. PHP и XML Web-services. Часть 1
+    file: course/chapter-03/lecture-20.md
+    presentation: course/chapter-03/presentation-20.md
   - number: 21
     id: 3-l21
     hours: 2
@@ -873,6 +987,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 21. PHP и XML Web-services. Часть 2
+    file: course/chapter-03/lecture-21.md
+    presentation: course/chapter-03/presentation-21.md
   - number: 6
     id: 3-s6
     hours: 2
@@ -887,6 +1003,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 6. REST API и JSON
+    file: course/chapter-03/selfwork-06.md
+    presentation: course/chapter-03/presentation-06.md
   - number: 22
     id: 3-l22
     hours: 2
@@ -901,6 +1019,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 22. Сокеты и сетевые функции. Часть 1
+    file: course/chapter-03/lecture-22.md
+    presentation: course/chapter-03/presentation-22.md
   - number: 23
     id: 3-l23
     hours: 2
@@ -915,6 +1035,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 23. Сокеты и сетевые функции. Часть 2
+    file: course/chapter-03/lecture-23.md
+    presentation: course/chapter-03/presentation-23.md
   - number: 24
     id: 3-l24
     hours: 2
@@ -929,6 +1051,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 24. Работа с графикой. Часть 1
+    file: course/chapter-03/lecture-24.md
+    presentation: course/chapter-03/presentation-24.md
   - number: 25
     id: 3-l25
     hours: 2
@@ -943,6 +1067,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 25. Работа с графикой. Часть 2
+    file: course/chapter-03/lecture-25.md
+    presentation: course/chapter-03/presentation-25.md
 - number: 4
   title: JavaScript, jQuery и AJAX
   hours: 32
@@ -962,6 +1088,8 @@ sections:
     - ПК 9.6
     title: Лекция 26. Язык сценариев JavaScript. Объектно-ориентированное программирование.
       Часть 1
+    file: course/chapter-04/lecture-26.md
+    presentation: course/chapter-04/presentation-26.md
   - number: 27
     id: 4-l27
     hours: 2
@@ -977,6 +1105,8 @@ sections:
     - ПК 9.6
     title: Лекция 27. Язык сценариев JavaScript. Объектно-ориентированное программирование.
       Часть 2
+    file: course/chapter-04/lecture-27.md
+    presentation: course/chapter-04/presentation-27.md
   - number: 33
     id: 4-p33
     hours: 2
@@ -992,6 +1122,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 33. Использование языка сценариев JavaScript при создании
       web-сайта. Часть 1
+    file: course/chapter-04/practice-33.md
+    presentation: course/chapter-04/presentation-33.md
   - number: 34
     id: 4-p34
     hours: 2
@@ -1007,6 +1139,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 34. Использование языка сценариев JavaScript при создании
       web-сайта. Часть 2
+    file: course/chapter-04/practice-34.md
+    presentation: course/chapter-04/presentation-34.md
   - number: 28
     id: 4-l28
     hours: 2
@@ -1021,6 +1155,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 28. Объекты в JavaScript. Часть 1
+    file: course/chapter-04/lecture-28.md
+    presentation: course/chapter-04/presentation-28.md
   - number: 29
     id: 4-l29
     hours: 2
@@ -1035,6 +1171,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 29. Объекты в JavaScript. Часть 2
+    file: course/chapter-04/lecture-29.md
+    presentation: course/chapter-04/presentation-29.md
   - number: 7
     id: 4-s7
     hours: 2
@@ -1049,6 +1187,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 7. JavaScript-библиотеки и фреймворки
+    file: course/chapter-04/selfwork-07.md
+    presentation: course/chapter-04/presentation-07.md
   - number: 30
     id: 4-l30
     hours: 2
@@ -1063,6 +1203,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 30. Основы jQuery и основы выборки элементов. Часть 1
+    file: course/chapter-04/lecture-30.md
+    presentation: course/chapter-04/presentation-30.md
   - number: 31
     id: 4-l31
     hours: 2
@@ -1077,6 +1219,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 31. Основы jQuery и основы выборки элементов. Часть 2
+    file: course/chapter-04/lecture-31.md
+    presentation: course/chapter-04/presentation-31.md
   - number: 35
     id: 4-p35
     hours: 2
@@ -1091,6 +1235,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 35. Использование библиотеки jQuery. Часть 1
+    file: course/chapter-04/practice-35.md
+    presentation: course/chapter-04/presentation-35.md
   - number: 36
     id: 4-p36
     hours: 2
@@ -1105,6 +1251,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 36. Использование библиотеки jQuery. Часть 2
+    file: course/chapter-04/practice-36.md
+    presentation: course/chapter-04/presentation-36.md
   - number: 32
     id: 4-l32
     hours: 2
@@ -1119,6 +1267,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 32. Технология AJAX. Часть 1
+    file: course/chapter-04/lecture-32.md
+    presentation: course/chapter-04/presentation-32.md
   - number: 33
     id: 4-l33
     hours: 2
@@ -1133,6 +1283,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 33. Технология AJAX. Часть 2
+    file: course/chapter-04/lecture-33.md
+    presentation: course/chapter-04/presentation-33.md
   - number: 37
     id: 4-p37
     hours: 2
@@ -1147,6 +1299,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 37. Применение технологии AJAX. Часть 1
+    file: course/chapter-04/practice-37.md
+    presentation: course/chapter-04/presentation-37.md
   - number: 38
     id: 4-p38
     hours: 2
@@ -1161,6 +1315,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 38. Применение технологии AJAX. Часть 2
+    file: course/chapter-04/practice-38.md
+    presentation: course/chapter-04/presentation-38.md
   - number: 8
     id: 4-s8
     hours: 2
@@ -1176,6 +1332,8 @@ sections:
     - ПК 9.6
     title: 'Самостоятельная работа 8. Асинхронное программирование в JavaScript: Promise,
       async/await'
+    file: course/chapter-04/selfwork-08.md
+    presentation: course/chapter-04/presentation-08.md
 - number: 5
   title: PHP-фреймворки, CMS и публикация сайта
   hours: 32
@@ -1194,6 +1352,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 34. PHP фреймворки. Часть 1
+    file: course/chapter-05/lecture-34.md
+    presentation: course/chapter-05/presentation-34.md
   - number: 35
     id: 5-l35
     hours: 2
@@ -1208,6 +1368,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 35. PHP фреймворки. Часть 2
+    file: course/chapter-05/lecture-35.md
+    presentation: course/chapter-05/presentation-35.md
   - number: 39
     id: 5-p39
     hours: 2
@@ -1223,6 +1385,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 39. Использование фреймворка для создания сайта. Часть
       1
+    file: course/chapter-05/practice-39.md
+    presentation: course/chapter-05/presentation-39.md
   - number: 40
     id: 5-p40
     hours: 2
@@ -1238,6 +1402,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 40. Использование фреймворка для создания сайта. Часть
       2
+    file: course/chapter-05/practice-40.md
+    presentation: course/chapter-05/presentation-40.md
   - number: 36
     id: 5-l36
     hours: 2
@@ -1252,6 +1418,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 36. CMS. Часть 1
+    file: course/chapter-05/lecture-36.md
+    presentation: course/chapter-05/presentation-36.md
   - number: 37
     id: 5-l37
     hours: 2
@@ -1266,6 +1434,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 37. CMS. Часть 2
+    file: course/chapter-05/lecture-37.md
+    presentation: course/chapter-05/presentation-37.md
   - number: 41
     id: 5-p41
     hours: 2
@@ -1280,6 +1450,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 41. Создание сайта на CMS. Часть 1
+    file: course/chapter-05/practice-41.md
+    presentation: course/chapter-05/presentation-41.md
   - number: 42
     id: 5-p42
     hours: 2
@@ -1294,6 +1466,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 42. Создание сайта на CMS. Часть 2
+    file: course/chapter-05/practice-42.md
+    presentation: course/chapter-05/presentation-42.md
   - number: 43
     id: 5-p43
     hours: 2
@@ -1308,6 +1482,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 43. Администрирование сайта. Часть 1
+    file: course/chapter-05/practice-43.md
+    presentation: course/chapter-05/presentation-43.md
   - number: 44
     id: 5-p44
     hours: 2
@@ -1322,6 +1498,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Практическая работа 44. Администрирование сайта. Часть 2
+    file: course/chapter-05/practice-44.md
+    presentation: course/chapter-05/presentation-44.md
   - number: 9
     id: 5-s9
     hours: 2
@@ -1336,6 +1514,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 9. SEO-оптимизация и продвижение сайта
+    file: course/chapter-05/selfwork-09.md
+    presentation: course/chapter-05/presentation-09.md
   - number: 38
     id: 5-l38
     hours: 2
@@ -1350,6 +1530,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 38. Размещение Web-сайта на сервере. Часть 1
+    file: course/chapter-05/lecture-38.md
+    presentation: course/chapter-05/presentation-38.md
   - number: 39
     id: 5-l39
     hours: 2
@@ -1364,6 +1546,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Лекция 39. Размещение Web-сайта на сервере. Часть 2
+    file: course/chapter-05/lecture-39.md
+    presentation: course/chapter-05/presentation-39.md
   - number: 45
     id: 5-p45
     hours: 2
@@ -1379,6 +1563,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 45. Публикация сайта на бесплатном хостинге. Часть
       1
+    file: course/chapter-05/practice-45.md
+    presentation: course/chapter-05/presentation-45.md
   - number: 46
     id: 5-p46
     hours: 2
@@ -1394,6 +1580,8 @@ sections:
     - ПК 9.6
     title: Практическая работа 46. Публикация сайта на бесплатном хостинге. Часть
       2
+    file: course/chapter-05/practice-46.md
+    presentation: course/chapter-05/presentation-46.md
   - number: 10
     id: 5-s10
     hours: 2
@@ -1408,6 +1596,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Самостоятельная работа 10. Выбор хостинга и домена для публикации сайта
+    file: course/chapter-05/selfwork-10.md
+    presentation: course/chapter-05/presentation-10.md
 - number: 6
   title: Курсовое проектирование
   hours: 30
@@ -1426,6 +1616,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 1. Выдача задания. Требования к курсовому проекту
+    file: course/chapter-06/coursedesign-01.md
+    presentation: course/chapter-06/presentation-01.md
   - number: 2
     id: 6-c2
     hours: 2
@@ -1441,6 +1633,8 @@ sections:
     - ПК 9.6
     title: Курсовое проектирование 2. Анализ требований и разработка технического
       задания
+    file: course/chapter-06/coursedesign-02.md
+    presentation: course/chapter-06/presentation-02.md
   - number: 3
     id: 6-c3
     hours: 2
@@ -1455,6 +1649,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 3. Предпроектное исследование. Спецификация требований
+    file: course/chapter-06/coursedesign-03.md
+    presentation: course/chapter-06/presentation-03.md
   - number: 4
     id: 6-c4
     hours: 2
@@ -1469,6 +1665,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 4. Проектирование структуры сайта и базы данных
+    file: course/chapter-06/coursedesign-04.md
+    presentation: course/chapter-06/presentation-04.md
   - number: 5
     id: 6-c5
     hours: 2
@@ -1483,6 +1681,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 5. Разработка дизайна и логотипа
+    file: course/chapter-06/coursedesign-05.md
+    presentation: course/chapter-06/presentation-05.md
   - number: 6
     id: 6-c6
     hours: 2
@@ -1497,6 +1697,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 6. Реализация клиентской части
+    file: course/chapter-06/coursedesign-06.md
+    presentation: course/chapter-06/presentation-06.md
   - number: 7
     id: 6-c7
     hours: 2
@@ -1511,6 +1713,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 7. Реализация серверной части
+    file: course/chapter-06/coursedesign-07.md
+    presentation: course/chapter-06/presentation-07.md
   - number: 8
     id: 6-c8
     hours: 2
@@ -1525,6 +1729,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 8. Подключение базы данных и тестирование
+    file: course/chapter-06/coursedesign-08.md
+    presentation: course/chapter-06/presentation-08.md
   - number: 9
     id: 6-c9
     hours: 2
@@ -1539,6 +1745,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 9. Оформление пояснительной записки
+    file: course/chapter-06/coursedesign-09.md
+    presentation: course/chapter-06/presentation-09.md
   - number: 10
     id: 6-c10
     hours: 2
@@ -1553,6 +1761,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Курсовое проектирование 10. Защита курсового проекта
+    file: course/chapter-06/coursedesign-10.md
+    presentation: course/chapter-06/presentation-10.md
   - number: 106
     id: 6-q106
     hours: 4
@@ -1567,6 +1777,8 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Консультации
+    file: course/chapter-06/consultation-106.md
+    presentation: course/chapter-06/presentation-106.md
   - number: 107
     id: 6-e107
     hours: 6
@@ -1581,3 +1793,5 @@ sections:
     - ПК 9.5
     - ПК 9.6
     title: Экзамен
+    file: course/chapter-06/exam-107.md
+    presentation: course/chapter-06/presentation-107.md
