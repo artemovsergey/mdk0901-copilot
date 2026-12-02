@@ -120,3 +120,19 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-02/lecture-10.md"
+- key: mysql-concepts
+  title: "MySQL 8.4 Reference Manual"
+  url: "https://dev.mysql.com/doc/refman/8.4/en/"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-11.md"
+- key: postgresql-docs
+  title: "PostgreSQL Documentation: Database Fundamentals"
+  url: "https://www.postgresql.org/docs/current/tutorial.html"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-11.md"
