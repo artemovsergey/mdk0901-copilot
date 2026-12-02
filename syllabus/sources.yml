@@ -72,3 +72,19 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-01/lecture-06.md"
+- key: mdn-http-cookies
+  title: "MDN: Using HTTP cookies"
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-07.md"
+- key: mdn-http-headers
+  title: "MDN: HTTP headers"
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-07.md"
