@@ -9,7 +9,7 @@ course:
   study_year: null
   semester: null
   teacher: ""
-  repo_slug: "mdk0901"
+  repo_slug: "mdk0901-copilot"
   stack: []
 
 # Часы: total = theory + practice + selfstudy + course_design + consultation + exam.
