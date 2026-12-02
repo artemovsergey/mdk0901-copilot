@@ -1,5 +1,17 @@
 schema: 1
 documents:
+  - id: uchebny-plan-iv-244
+    title: Учебный план ИВ-244 (2024-2028)
+    number: ""
+    date: "2025"
+    source: "ГБПОУ СКС"
+    file: "syllabus/normative/uchebny-plan-iv-244-2024-2028.docx"
+    original: "syllabus/normative/uchebny-plan-iv-244-2024-2028.docx"
+    status: local
+    used_for: [rp, ktp]
+    provenance: repo
+    checked: "2026-12-02"
+
   - id: fgos-09.02.07
     title: ФГОС СПО по специальности 09.02.07 «Информационные системы и программирование»
     number: "1547"
