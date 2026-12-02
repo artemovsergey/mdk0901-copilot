@@ -1,5 +1,29 @@
 schema: 1
 documents:
+  - id: pm-09-rp-2026
+    title: Рабочая программа ПМ.09 «Проектирование, разработка и оптимизация веб-приложений»
+    number: ""
+    date: "2026"
+    source: "ГБПОУ СКС"
+    file: "syllabus/normative/pm-09-rp-2026.doc"
+    original: "syllabus/normative/pm-09-rp-2026.doc"
+    status: local
+    used_for: [rp]
+    provenance: repo
+    checked: "2026-12-02"
+
+  - id: ktp-mdk-09.01-2026
+    title: КТП МДК 09.01 «Проектирование и разработка веб-приложений»
+    number: ""
+    date: "2026"
+    source: "ГБПОУ СКС"
+    file: "syllabus/normative/ktp-mdk-09.01-2026.docx"
+    original: "syllabus/normative/ktp-mdk-09.01-2026.docx"
+    status: local
+    used_for: [rp, ktp]
+    provenance: repo
+    checked: "2026-12-02"
+
   - id: uchebny-plan-iv-244
     title: Учебный план ИВ-244 (2024-2028)
     number: ""
