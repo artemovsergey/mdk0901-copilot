@@ -136,3 +136,11 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-02/lecture-11.md"
+- key: mysql-phpmyadmin
+  title: "phpMyAdmin Documentation"
+  url: "https://docs.phpmyadmin.net/"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-12.md"
