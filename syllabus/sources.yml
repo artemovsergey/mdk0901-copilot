@@ -96,3 +96,19 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-02/lecture-08.md"
+- key: php-filesystem
+  title: "PHP Manual: Filesystem"
+  url: "https://www.php.net/manual/en/book.filesystem.php"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-09.md"
+- key: php-filenames
+  title: "PHP Manual: Filesystem functions"
+  url: "https://www.php.net/manual/en/ref.filesystem.php"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-09.md"
