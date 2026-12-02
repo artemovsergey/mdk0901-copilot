@@ -1,0 +1,3 @@
+workdir: demo
+setup:
+  - docker run --rm -v "$PWD:/work" -w /work php:cli php examples.php

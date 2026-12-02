@@ -32,3 +32,19 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-01/lecture-03.md"
+- key: php-manual
+  title: "PHP Manual: Basic syntax"
+  url: "https://www.php.net/manual/en/language.basic-syntax.php"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-04.md"
+- key: php-types
+  title: "PHP Manual: Types"
+  url: "https://www.php.net/manual/en/language.types.php"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-04.md"
