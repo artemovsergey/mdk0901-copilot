@@ -112,3 +112,11 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-02/lecture-09.md"
+- key: php-file-upload
+  title: "PHP Manual: POST method uploads"
+  url: "https://www.php.net/manual/en/features.file-upload.post-method.php"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-10.md"
