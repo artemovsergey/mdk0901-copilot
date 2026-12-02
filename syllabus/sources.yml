@@ -88,3 +88,11 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-02/lecture-07.md"
+- key: mdn-sessions
+  title: "OWASP: Session Management Cheat Sheet"
+  url: "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-02/lecture-08.md"
