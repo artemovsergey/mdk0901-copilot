@@ -8,3 +8,27 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-01/lecture-01.md"
+- key: w3c-html
+  title: "W3C: Web Design and Applications"
+  url: "https://www.w3.org/standards/webdesign/"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-02.md"
+- key: wcag
+  title: "W3C: Web Content Accessibility Guidelines"
+  url: "https://www.w3.org/WAI/standards-guidelines/wcag/"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-03.md"
+- key: mdn-a11y
+  title: "MDN: Accessibility"
+  url: "https://developer.mozilla.org/en-US/docs/Web/Accessibility"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-03.md"

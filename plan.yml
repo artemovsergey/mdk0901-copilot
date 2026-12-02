@@ -85,7 +85,8 @@ sections:
     number: 2
     title: Лекция 2. Современные технологии разработки веб-приложений
     hours: 2
-    prerequisites: []
+    prerequisites:
+    - 1-l1
     outcomes:
     - ПК 9.1
     - ПК 9.2
@@ -93,18 +94,22 @@ sections:
     - ПК 9.4
     - ПК 9.5
     - ПК 9.6
-    sources: []
+    sources:
+    - mdn-web
+    - w3c-html
     file: course/chapter-01/lecture-02.md
     presentation: course/chapter-01/presentation-02.md
     slides: ''
-    planned: true
+    planned: false
   - id: 1-l3
     kind: lecture
     number: 3
     title: Лекция 3. Основные требования, предъявляемые к дизайну графических интерфейсов
       способам передачи информации в сети Интернет
     hours: 2
-    prerequisites: []
+    prerequisites:
+    - 1-l1
+    - 1-l2
     outcomes:
     - ПК 9.1
     - ПК 9.2
@@ -112,11 +117,13 @@ sections:
     - ПК 9.4
     - ПК 9.5
     - ПК 9.6
-    sources: []
+    sources:
+    - wcag
+    - mdn-a11y
     file: course/chapter-01/lecture-03.md
     presentation: course/chapter-01/presentation-03.md
     slides: ''
-    planned: true
+    planned: false
   - id: 1-p1
     kind: practice
     number: 1
