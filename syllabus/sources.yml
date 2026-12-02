@@ -56,3 +56,19 @@ sources:
   checked: "2026-12-02"
   used_in:
   - "course/chapter-01/lecture-05.md"
+- key: mdn-http-methods
+  title: "MDN: HTTP request methods"
+  url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-06.md"
+- key: php-manual-forms
+  title: "PHP Manual: Handling external variables"
+  url: "https://www.php.net/manual/en/language.variables.external.php"
+  status: official
+  provenance: internet
+  checked: "2026-12-02"
+  used_in:
+  - "course/chapter-01/lecture-06.md"
